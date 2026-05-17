@@ -1,0 +1,17 @@
+Tarea: Construcción de un Analizador con ANTLR4 y JavaScript
+Tema: 39568_13
+
+Gramática asignada:
+
+FunctionDeclaration ::= "function" Identifier "(" [ ParameterList ] ")" "{" FunctionBody "}"
+ParameterList ::= Identifier { "," Identifier }
+FunctionBody ::= { Statement }
+Statement ::= ExpressionStatement | ConsoleStatement
+ExpressionStatement ::= Expression ";"
+ConsoleStatement ::= "console" "." "log" "(" Expression ")" ";"
+Expression ::= Term { ("+" | "-") Term }
+Term ::= Identifier | Number | "(" Expression ")"
+Identifier ::= letter { letter | digit | "_" }
+Number ::= digit { digit }
+letter ::= "a" | ... | "z" | "A" | ... | "Z"
+digit ::= "0" | ... | "9"

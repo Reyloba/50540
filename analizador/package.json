@@ -1,0 +1,19 @@
+{
+  "name": "analizador-sintactico-antlr4-javascript",
+  "version": "1.0.0",
+  "description": "Analizador léxico y sintáctico para un sub-lenguaje reducido de JavaScript usando ANTLR4 y JavaScript.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "generate": "antlr4 -Dlanguage=JavaScript -visitor -listener -o generated MiniJS.g4",
+    "start": "node index.js input.txt",
+    "test:correcto1": "node index.js ../ejemplos/correcto1.txt --args=5,3",
+    "test:correcto2": "node index.js ../ejemplos/correcto2.txt --args=10",
+    "test:incorrecto1": "node index.js ../ejemplos/incorrecto1.txt",
+    "test:incorrecto2": "node index.js ../ejemplos/incorrecto2.txt"
+  },
+  "dependencies": {
+    "antlr4": "^4.13.2"
+  },
+  "devDependencies": {}
+}

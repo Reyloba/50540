@@ -1,0 +1,5 @@
+function mostrar(x) {
+    console.log(x);
+    console.log((x + 25) - 4);
+    100 - x;
+}
